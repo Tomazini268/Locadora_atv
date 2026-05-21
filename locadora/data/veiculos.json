@@ -1,0 +1,50 @@
+[
+    {
+        "Tipo": "Ação",
+        "modelo": "Lego batman legacy of the dark knight",
+        "placa": "PS5",
+        "disponivel": false
+    },
+    {
+        "Tipo": "Aventura",
+        "modelo": "Uncharted 4: A Thief's end",
+        "placa": "PS4",
+        "disponivel": true
+    },
+    {
+        "Tipo": "Beat 'em up",
+        "modelo": "Yakuza 0",
+        "placa": "PS4",
+        "disponivel": true
+    },
+    {
+        "Tipo": "FPS",
+        "modelo": "Doom Eternal",
+        "placa": "XBOX",
+        "disponivel": false
+    },
+    {
+        "Tipo": "Hack and Slash",
+        "modelo": "Ninja Gaiden II",
+        "placa": "XBOX-360",
+        "disponivel": false
+    },
+    {
+        "Tipo": "Roguelike",
+        "modelo": "Hades II",
+        "placa": "PC",
+        "disponivel": true
+    },
+    {
+        "Tipo": "RPG",
+        "modelo": "Persona 5 Roayal",
+        "placa": "PS5",
+        "disponivel": true
+    },
+    {
+        "Tipo": "Survival Horror",
+        "modelo": "Resident Evil Requiem",
+        "placa": "PS5",
+        "disponivel": true
+    }
+]
